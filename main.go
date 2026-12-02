@@ -2,10 +2,11 @@ package main
 
 import (
 	"fmt"
-	"osarek/advent26/day1"
+	"osarek/advent26/day2"
 )
 
 func main() {
-	fmt.Printf("multiply the 3 most %d\n", day1.Day1(true))
-	fmt.Printf("multiply the 3 less %d\n", day1.Day1(false))
+	// fmt.Printf("Day1: multiply the 3 most %d\n", day1.Day1(true))
+	// fmt.Printf("Day1: multiply the 3 less %d\n", day1.Day1(false))
+	fmt.Printf("Day2: Moves %d\n", day2.Day2())
 }
