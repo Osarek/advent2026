@@ -1,4 +1,4 @@
-package day1
+package days
 
 import (
 	"osarek/advent26/utils"
