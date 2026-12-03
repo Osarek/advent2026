@@ -6,8 +6,8 @@ import (
 )
 
 func main() {
-	// fmt.Printf("Day1: multiply the 3 most %d\n", day1.Day1(true))
-	// fmt.Printf("Day1: multiply the 3 less %d\n", day1.Day1(false))
-	// fmt.Printf("Day2: Moves %d\n", day2.Day2(day2.Program))
-	fmt.Printf("Day2: Moves %d\n", days.Day2(days.Rearrang(days.Program)))
+	fmt.Printf("Day1.1: %d\n", days.Day1(true))
+	fmt.Printf("Day1.2: %d\n", days.Day1(false))
+	fmt.Printf("Day2.1: Moves %d\n", days.Day2(days.Program))
+	fmt.Printf("Day2.2: Moves %d\n", days.Day2(days.Rearrang(days.Program)))
 }

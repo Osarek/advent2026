@@ -1,7 +1,6 @@
 package days
 
 import (
-	"fmt"
 	"strings"
 )
 
@@ -18,7 +17,6 @@ func Rearrang(program string) string {
 			output += string(b)
 		}
 	}
-	fmt.Println(output)
 	return output
 }
 func Day2(program string) int {

@@ -13,7 +13,7 @@ func Day1(asc bool) int {
 		Value int
 	}
 
-	input := utils.ReadFile("day1/input.txt")
+	input := utils.ReadFile("days/input_day1.txt")
 
 	// slices.Sort(input)
 	// fmt.Println(input)
